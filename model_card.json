@@ -1,0 +1,20 @@
+{
+  "architecture": "model.CNN(dropout=0.3)",
+  "learning_rate": 0.003,
+  "seed": 0,
+  "input": "uint8 (n, 28, 28)",
+  "preprocessing": "pixel / 255, reshape to (n, 1, 28, 28); see model.preprocess",
+  "classes": [
+    "T-shirt/top",
+    "Trouser",
+    "Pullover",
+    "Dress",
+    "Coat",
+    "Sandal",
+    "Shirt",
+    "Sneaker",
+    "Bag",
+    "Ankle boot"
+  ],
+  "validation_split": "12,000 / 3,000 stratified from Fashion-MNIST train, random_state 42"
+}
